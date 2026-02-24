@@ -1,5 +1,8 @@
 {
     "name": "nosir/mvc_model",
+    "description": "Lightweight PHP MVC core framework for rapid development.",
+    "type": "library",
+    "license": "MIT",
     "autoload": {
         "psr-4": {
             "App\\Core\\": "src/"
